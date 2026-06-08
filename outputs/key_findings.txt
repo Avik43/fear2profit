@@ -1,0 +1,23 @@
+============================================================
+KEY FINDINGS — Bitcoin Sentiment × Trader Performance
+============================================================
+
+1. Highest mean daily PnL regime : Extreme Fear
+2. Highest average win rate regime : Fear
+3. Highest trading volume regime  : Extreme Fear
+
+Correlation (Fear/Greed score vs daily PnL):
+  Pearson  r = -0.250  (p = 0.0000)
+  Spearman ρ = -0.165  (p = 0.0008)
+
+Mann-Whitney U (Fear vs Greed PnL distributions):
+  statistic = 15292  p = 0.0000
+
+Sharpe-like Ratios by Sentiment:
+  Extreme Fear   : 0.811
+  Fear           : 0.449
+  Neutral        : 0.652
+  Greed          : 0.138
+  Extreme Greed  : 0.283
+
+============================================================
